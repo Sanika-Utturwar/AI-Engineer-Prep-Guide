@@ -260,30 +260,7 @@
      "n": 40,
      "title": "Matplotlib and Seaborn",
      "priority": "Medium",
-     "planned": [
-      "Data visualization fundamentals",
-      "Chart selection",
-      "Matplotlib architecture",
-      "Pyplot vs object-oriented API",
-      "Line charts",
-      "Bar charts",
-      "Stacked bar charts",
-      "Histograms",
-      "Scatter plots",
-      "Box plots",
-      "Violin plots",
-      "Heatmaps",
-      "KDE plots",
-      "Pair plots",
-      "Subplots",
-      "Annotations",
-      "Chart customization",
-      "Misleading visualizations",
-      "Chart exports",
-      "Automated visualization",
-      "AI-powered chart selection",
-      "Practical project"
-     ]
+     "lede": "Visualization fundamentals, Matplotlib and Seaborn, chart selection, customization, subplots, exporting charts and LLM-driven chart generation."
     },
     {
      "n": 41,

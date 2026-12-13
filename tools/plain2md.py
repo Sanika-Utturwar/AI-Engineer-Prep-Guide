@@ -13,10 +13,11 @@ lines = open(raw, encoding='utf-8').read().split('\n')
 # explicit multi-line code blocks (1-based inclusive line numbers) found by inspection
 RANGES = {
     37: [(1270, 1294, 'sql'), (1299, 1346, 'sql')],
+    40: [(978, 985, 'json'), (954, 969, 'text')],
     38: [(1018, 1022, 'json'), (1035, 1057, 'json'), (505, 511, 'text'), (559, 561, 'text')],
 }.get(n, [])
 
-CODE = re.compile(r'^(import |from [\w.]+ import |def |class |@\w+|pip install|print\(|plt\.|sns\.|pd\.|np\.|df\.|df\[|series\.|usage\.|s = |q1 = |values = |salaries = |latencies = |mean = |a = np|numeric = |profile = |missing_|exact_|duplicate_|monthly = |regional = |failures = |daily_usage|summary = |engine = |model = |result = |[a-z_]+ = [\w.]+\(.*)')
+CODE = re.compile(r'^(fig, |fig = |fig\.|ax\d?\.|ax\d? = |g = |sns\.|regions = |modules = |models = |expenses = |labels = |activity = |model_[a-z]+ = |input_tokens = |expenses = |from matplotlib|from fastapi|from pathlib|from io |from typing |files = |[a-z_]+, [a-z_0-9]+ = |import |from [\w.]+ import |def |class |@\w+|pip install|print\(|plt\.|sns\.|pd\.|np\.|df\.|df\[|series\.|usage\.|s = |q1 = |values = |salaries = |latencies = |mean = |a = np|numeric = |profile = |missing_|exact_|duplicate_|monthly = |regional = |failures = |daily_usage|summary = |engine = |model = |result = |[a-z_]+ = [\w.]+\(.*)')
 HEAD = re.compile(r'^(\d+)\.(\d+) \S')
 
 def is_code(l):

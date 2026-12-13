@@ -57,7 +57,7 @@ def glue_pass(t):
         i = j
     return ''.join(out), c
 total = 0
-for n in (37, 38):
+for n in (37, 38, 40):
     for f in sorted(glob.glob(ROOT + 'ch%d-*.html' % n)):
         t = open(f, encoding='utf-8').read()
         new, c = convert(t); new, c2 = glue_pass(new); c += c2; total += c

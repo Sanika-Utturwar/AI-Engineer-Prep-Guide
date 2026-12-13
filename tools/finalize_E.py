@@ -1,6 +1,6 @@
 import json,re,os,glob
 R='d:/Projects/AI Engineer Prep Guide/'
-chs=[37,38,44,45,46,47,48]
+chs=[37,38,40,44,45,46,47,48]
 meta={}
 def footer(n):
     t=open(R+'sources/section-%02d.md'%n,encoding='utf-8').read()
@@ -22,7 +22,8 @@ for n in chs:
     json.dump([],open(R+'content/technologies/ch%02d.json'%n,'w',encoding='utf-8'))
     meta[n]=footer(n)
 b=json.load(open(R+'content/book.json',encoding='utf-8'))
-led={37:'KPIs and metrics across finance, SaaS, sales, marketing, HR, operations, support, inventory and AI, plus a Python and SQL KPI engine.',
+led={40:'Visualization fundamentals, Matplotlib and Seaborn, chart selection, customization, subplots, exporting charts and LLM-driven chart generation.',
+37:'KPIs and metrics across finance, SaaS, sales, marketing, HR, operations, support, inventory and AI, plus a Python and SQL KPI engine.',
 38:'Exploratory data analysis: profiling, descriptive statistics, distributions, outliers, correlation, missing data, time series and AI-assisted EDA.',
 48:'The complete AI Business Analyst platform: architecture, ETL, semantic layer, agents, forecasting, workflows, reporting, security, deployment, evaluation and interview strategy.',
 47:'Time series, stationarity, baselines, exponential smoothing, ARIMA/SARIMA, Prophet, ML and deep forecasting, leakage, backtesting, intervals, anomaly detection and drift.',
