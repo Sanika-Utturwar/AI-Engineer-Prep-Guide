@@ -77985,20 +77985,7 @@ etricDefinition(
 <aside class="callout note" data-title="Editor's note"><p>The source text of this snippet ends here; the remainder of the original listing was not included in the supplied material.</p></aside>
 <p>This allows your dashboards, AI agents and automated reports to reuse the same approved business definitions.</p>
 <h2 id="s37-74"><span class="sec-num">37.74</span> Integrate the KPI engine with an AI agent</h2>
-<p>User asks a business question</p>
-<p>Why did profitability decline?</p>
-<p>LLM identifies analytical intent</p>
-<p>Profit margin and period comparison</p>
-<p>KPI registry selects approved metrics</p>
-<p>Revenue, expenses, profit and growth</p>
-<p>SQL / Python calculates metrics</p>
-<p>Deterministic and validated calculations</p>
-<p>Analytical tools investigate contributors</p>
-<p>Regional and product-level breakdown</p>
-<p>LLM generates explanation</p>
-<p>Verified findings and investigation suggestions</p>
-<p>Dashboard displays results</p>
-<p>Charts, tables, alerts and report exports</p>
+<figure class="fig"><ol class="flow"><li><strong>User asks a business question</strong><br>Why did profitability decline?</li><li><strong>LLM identifies analytical intent</strong><br>Profit margin and period comparison</li><li><strong>KPI registry selects approved metrics</strong><br>Revenue, expenses, profit and growth</li><li><strong>SQL / Python calculates metrics</strong><br>Deterministic and validated calculations</li><li><strong>Analytical tools investigate contributors</strong><br>Regional and product-level breakdown</li><li><strong>LLM generates explanation</strong><br>Verified findings and investigation suggestions</li><li><strong>Dashboard displays results</strong><br>Charts, tables, alerts and report exports</li></ol></figure>
 <p>This architecture would be particularly useful for your proposed AI business analyst portfolio project.</p>
 <div class="ch-part" id="c37-pp"><span class="ch-part-label">Part P</span> Important Interview Questions and Answers</div>
 <div class="qa-toolbar"></div>
@@ -78089,33 +78076,14 @@ etricDefinition(
 <p>Inspect structure, completeness and data types</p>
 <p>Data cleaning</p>
 <p>Handle duplicates, invalid values and inconsistencies</p>
-<p>Exploratory data analysis</p>
-<p>Discover patterns, distributions and relationships</p>
-<p>Business analysis / Feature engineering</p>
-<p>Calculate KPIs or prepare model inputs</p>
-<p>Dashboard / Machine learning / AI</p>
-<p>Present insights, predictions and recommendations</p>
-<p>Business decisions</p>
-<p>Take informed actions</p>
+<figure class="fig"><ol class="flow"><li><strong>Exploratory data analysis</strong><br>Discover patterns, distributions and relationships</li><li><strong>Business analysis / Feature engineering</strong><br>Calculate KPIs or prepare model inputs</li><li><strong>Dashboard / Machine learning / AI</strong><br>Present insights, predictions and recommendations</li><li><strong>Business decisions</strong><br>Take informed actions</li></ol></figure>
 <p>In practice, EDA and data cleaning are iterative. Discovering an unexpected pattern may require returning to the cleaning stage.</p>
 <h2 id="s38-3"><span class="sec-num">38.3</span> Data cleaning vs EDA vs feature engineering</h2>
 <div class="tbl"><table><thead><tr><th>Process</th><th>Purpose</th><th>Example</th></tr></thead><tbody><tr><td>Data profiling</td><td>Understand dataset characteristics</td><td>Identify missing columns</td></tr><tr><td>Data cleaning</td><td>Correct data-quality problems</td><td>Remove verified duplicate transactions</td></tr><tr><td>EDA</td><td>Discover patterns and relationships</td><td>Investigate declining regional revenue</td></tr><tr><td>Feature engineering</td><td>Create useful variables</td><td>Calculate customer purchase frequency</td></tr><tr><td>Statistical analysis</td><td>Evaluate hypotheses and uncertainty</td><td>Test whether conversion rates differ</td></tr><tr><td>Machine learning</td><td>Learn predictive patterns</td><td>Predict customer churn</td></tr><tr><td>Business Intelligence</td><td>Present actionable information</td><td>Build a management dashboard</td></tr></tbody></table></div>
 <div class="ch-part" id="c38-pb"><span class="ch-part-label">Part B</span> Understanding Your Dataset</div>
 <h2 id="s38-4"><span class="sec-num">38.4</span> Types of variables</h2>
 <p>Before analyzing data, understand the types of variables available.</p>
-<p>Data variables</p>
-<p>Numerical</p>
-<p>Quantitative measurements</p>
-<p>Discrete</p>
-<p>Order count, number of employees, token count</p>
-<p>Continuous</p>
-<p>Temperature, latency, weight, duration</p>
-<p>Categorical</p>
-<p>Groups or classifications</p>
-<p>Nominal</p>
-<p>Region, court name, department</p>
-<p>Ordinal</p>
-<p>Low, medium, high risk</p>
+<div class="tbl plain"><table><thead><tr><th>Variable type</th><th>Sub-type</th><th>Meaning / examples</th></tr></thead><tbody><tr><td>Numerical</td><td>—</td><td>Quantitative measurements</td></tr><tr><td>Numerical</td><td>Discrete</td><td>Order count, number of employees, token count</td></tr><tr><td>Numerical</td><td>Continuous</td><td>Temperature, latency, weight, duration</td></tr><tr><td>Categorical</td><td>—</td><td>Groups or classifications</td></tr><tr><td>Categorical</td><td>Nominal</td><td>Region, court name, department</td></tr><tr><td>Categorical</td><td>Ordinal</td><td>Low, medium, high risk</td></tr></tbody></table></div>
 <p>Other important variable types include dates, timestamps, identifiers, free-form text and Boolean values.</p>
 <p>A customer ID may contain numbers, but calculating its average would have no meaningful business interpretation.</p>
 <h2 id="s38-5"><span class="sec-num">38.5</span> Create a sample business dataset</h2>
@@ -78246,12 +78214,7 @@ plt.show()</code></pre>
 <div class="tbl"><table><thead><tr><th>Histogram</th><th>Bar chart</th></tr></thead><tbody><tr><td>Numerical intervals</td><td>Discrete categories</td></tr><tr><td>Bars generally touch</td><td>Bars generally separated</td></tr><tr><td>Shows distribution</td><td>Shows category comparison</td></tr><tr><td>Example: Salary distribution</td><td>Example: Revenue by region</td></tr></tbody></table></div>
 <h2 id="s38-16"><span class="sec-num">38.16</span> Normal distribution and skewness</h2>
 <p>Skewness measures distribution asymmetry.</p>
-<p>Negative skew — left-skewed</p>
-<p>Long tail toward smaller values</p>
-<p>Symmetric distribution</p>
-<p>Balanced tails around the center</p>
-<p>Positive skew — right-skewed</p>
-<p>Long tail toward larger values</p>
+<div class="tbl plain"><table><thead><tr><th>Shape</th><th>Description</th></tr></thead><tbody><tr><td>Negative skew — left-skewed</td><td>Long tail toward smaller values</td></tr><tr><td>Symmetric distribution</td><td>Balanced tails around the center</td></tr><tr><td>Positive skew — right-skewed</td><td>Long tail toward larger values</td></tr></tbody></table></div>
 <div class="tbl"><table><thead><tr><th>Distribution</th><th>Typical example</th></tr></thead><tbody><tr><td>Positive skew</td><td>Salaries, house prices, API latency</td></tr><tr><td>Negative skew</td><td>Scores on a very easy examination</td></tr><tr><td>Approximately symmetric</td><td>Some physical measurements</td></tr></tbody></table></div>
 <p>Calculate skewness:</p>
 <pre class="code" data-lang="python"><code>df["revenue"].skew()</code></pre>
@@ -78535,12 +78498,7 @@ pareto["cumulative_pct"] = (
 <div class="ch-part" id="c38-pj"><span class="ch-part-label">Part J</span> Time-Series Exploratory Analysis</div>
 <h2 id="s38-39"><span class="sec-num">38.39</span> Components of time-series data</h2>
 <div class="tbl"><table><thead><tr><th>Component</th><th>Meaning</th></tr></thead><tbody><tr><td>Trend</td><td>Long-term increase or decrease</td></tr><tr><td>Seasonality</td><td>Repeating patterns at fixed intervals</td></tr><tr><td>Cyclic behaviour</td><td>Longer recurring fluctuations without necessarily fixed intervals</td></tr><tr><td>Noise</td><td>Irregular variation</td></tr><tr><td>Structural break</td><td>Significant change in underlying behaviour</td></tr></tbody></table></div>
-<p>Trend</p>
-<p>Long-term growth</p>
-<p>Seasonality</p>
-<p>Repeating periodic pattern</p>
-<p>Noise</p>
-<p>Irregular fluctuations</p>
+<div class="tbl plain"><table><thead><tr><th>Component</th><th>Meaning</th></tr></thead><tbody><tr><td>Trend</td><td>Long-term growth</td></tr><tr><td>Seasonality</td><td>Repeating periodic pattern</td></tr><tr><td>Noise</td><td>Irregular fluctuations</td></tr></tbody></table></div>
 <p>Examples of seasonality include increased retail sales during festivals, weekday patterns in application traffic and recurring month-end business reporting activity.</p>
 <h2 id="s38-40"><span class="sec-num">38.40</span> Moving averages</h2>
 <p>A moving average smooths short-term fluctuations to reveal broader patterns.</p>
@@ -78662,22 +78620,7 @@ print(engine.correlations())</code></pre>
 <p>Instead of sending the entire Excel file to the LLM, expose controlled analytical tools.</p>
 <div class="tbl"><table><thead><tr><th>Tool</th><th>Responsibility</th></tr></thead><tbody><tr><td>inspect_dataset</td><td>Identify columns and data types</td></tr><tr><td>profile_missing_values</td><td>Analyze data completeness</td></tr><tr><td>find_duplicates</td><td>Identify potential duplicate records</td></tr><tr><td>describe_column</td><td>Calculate descriptive statistics</td></tr><tr><td>calculate_kpis</td><td>Compute approved business metrics</td></tr><tr><td>detect_outliers</td><td>Identify unusual observations</td></tr><tr><td>calculate_correlations</td><td>Measure relationships</td></tr><tr><td>analyze_trends</td><td>Explore historical changes</td></tr><tr><td>compare_segments</td><td>Compare departments or categories</td></tr><tr><td>generate_chart</td><td>Produce approved visualizations</td></tr><tr><td>generate_report</td><td>Produce final analytical report</td></tr></tbody></table></div>
 <h2 id="s38-49"><span class="sec-num">38.49</span> AI EDA agent architecture</h2>
-<p>User uploads dataset</p>
-<p>Excel, CSV or Parquet</p>
-<p>Dataset profiling</p>
-<p>Schema, sample rows, types and quality checks</p>
-<p>AI analysis planner</p>
-<p>Select relevant analytical operations</p>
-<p>Approved analytical tools</p>
-<p>Pandas, SQL, statistics and visualization</p>
-<p>Result evaluation</p>
-<p>Verify findings, calculations and evidence</p>
-<p>Additional investigation</p>
-<p>Explore important segments or anomalies</p>
-<p>AI insight generator</p>
-<p>Summarize verified analytical findings</p>
-<p>Final MIS report</p>
-<p>Dashboard, charts, recommendations and limitations</p>
+<figure class="fig"><ol class="flow"><li><strong>User uploads dataset</strong><br>Excel, CSV or Parquet</li><li><strong>Dataset profiling</strong><br>Schema, sample rows, types and quality checks</li><li><strong>AI analysis planner</strong><br>Select relevant analytical operations</li><li><strong>Approved analytical tools</strong><br>Pandas, SQL, statistics and visualization</li><li><strong>Result evaluation</strong><br>Verify findings, calculations and evidence</li><li><strong>Additional investigation</strong><br>Explore important segments or anomalies</li><li><strong>AI insight generator</strong><br>Summarize verified analytical findings</li><li><strong>Final MIS report</strong><br>Dashboard, charts, recommendations and limitations</li></ol></figure>
 <p>The planner can repeat selected analytical operations when an interesting finding requires deeper investigation.</p>
 <p>The agent should have execution limits, approved tools, tenant-aware permissions and clear termination conditions.</p>
 <h2 id="s38-50"><span class="sec-num">38.50</span> Structured AI analysis requests</h2>

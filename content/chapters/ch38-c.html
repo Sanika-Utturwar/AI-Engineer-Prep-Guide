@@ -40,12 +40,7 @@ pareto["cumulative_pct"] = (
 <div class="ch-part" id="c38-pj"><span class="ch-part-label">Part J</span> Time-Series Exploratory Analysis</div>
 <h2 id="s38-39"><span class="sec-num">38.39</span> Components of time-series data</h2>
 <div class="tbl"><table><thead><tr><th>Component</th><th>Meaning</th></tr></thead><tbody><tr><td>Trend</td><td>Long-term increase or decrease</td></tr><tr><td>Seasonality</td><td>Repeating patterns at fixed intervals</td></tr><tr><td>Cyclic behaviour</td><td>Longer recurring fluctuations without necessarily fixed intervals</td></tr><tr><td>Noise</td><td>Irregular variation</td></tr><tr><td>Structural break</td><td>Significant change in underlying behaviour</td></tr></tbody></table></div>
-<p>Trend</p>
-<p>Long-term growth</p>
-<p>Seasonality</p>
-<p>Repeating periodic pattern</p>
-<p>Noise</p>
-<p>Irregular fluctuations</p>
+<div class="tbl plain"><table><thead><tr><th>Component</th><th>Meaning</th></tr></thead><tbody><tr><td>Trend</td><td>Long-term growth</td></tr><tr><td>Seasonality</td><td>Repeating periodic pattern</td></tr><tr><td>Noise</td><td>Irregular fluctuations</td></tr></tbody></table></div>
 <p>Examples of seasonality include increased retail sales during festivals, weekday patterns in application traffic and recurring month-end business reporting activity.</p>
 <h2 id="s38-40"><span class="sec-num">38.40</span> Moving averages</h2>
 <p>A moving average smooths short-term fluctuations to reveal broader patterns.</p>
@@ -167,22 +162,7 @@ print(engine.correlations())</code></pre>
 <p>Instead of sending the entire Excel file to the LLM, expose controlled analytical tools.</p>
 <div class="tbl"><table><thead><tr><th>Tool</th><th>Responsibility</th></tr></thead><tbody><tr><td>inspect_dataset</td><td>Identify columns and data types</td></tr><tr><td>profile_missing_values</td><td>Analyze data completeness</td></tr><tr><td>find_duplicates</td><td>Identify potential duplicate records</td></tr><tr><td>describe_column</td><td>Calculate descriptive statistics</td></tr><tr><td>calculate_kpis</td><td>Compute approved business metrics</td></tr><tr><td>detect_outliers</td><td>Identify unusual observations</td></tr><tr><td>calculate_correlations</td><td>Measure relationships</td></tr><tr><td>analyze_trends</td><td>Explore historical changes</td></tr><tr><td>compare_segments</td><td>Compare departments or categories</td></tr><tr><td>generate_chart</td><td>Produce approved visualizations</td></tr><tr><td>generate_report</td><td>Produce final analytical report</td></tr></tbody></table></div>
 <h2 id="s38-49"><span class="sec-num">38.49</span> AI EDA agent architecture</h2>
-<p>User uploads dataset</p>
-<p>Excel, CSV or Parquet</p>
-<p>Dataset profiling</p>
-<p>Schema, sample rows, types and quality checks</p>
-<p>AI analysis planner</p>
-<p>Select relevant analytical operations</p>
-<p>Approved analytical tools</p>
-<p>Pandas, SQL, statistics and visualization</p>
-<p>Result evaluation</p>
-<p>Verify findings, calculations and evidence</p>
-<p>Additional investigation</p>
-<p>Explore important segments or anomalies</p>
-<p>AI insight generator</p>
-<p>Summarize verified analytical findings</p>
-<p>Final MIS report</p>
-<p>Dashboard, charts, recommendations and limitations</p>
+<figure class="fig"><ol class="flow"><li><strong>User uploads dataset</strong><br>Excel, CSV or Parquet</li><li><strong>Dataset profiling</strong><br>Schema, sample rows, types and quality checks</li><li><strong>AI analysis planner</strong><br>Select relevant analytical operations</li><li><strong>Approved analytical tools</strong><br>Pandas, SQL, statistics and visualization</li><li><strong>Result evaluation</strong><br>Verify findings, calculations and evidence</li><li><strong>Additional investigation</strong><br>Explore important segments or anomalies</li><li><strong>AI insight generator</strong><br>Summarize verified analytical findings</li><li><strong>Final MIS report</strong><br>Dashboard, charts, recommendations and limitations</li></ol></figure>
 <p>The planner can repeat selected analytical operations when an interesting finding requires deeper investigation.</p>
 <p>The agent should have execution limits, approved tools, tenant-aware permissions and clear termination conditions.</p>
 <h2 id="s38-50"><span class="sec-num">38.50</span> Structured AI analysis requests</h2>

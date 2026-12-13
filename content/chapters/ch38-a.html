@@ -15,33 +15,14 @@
 <p>Inspect structure, completeness and data types</p>
 <p>Data cleaning</p>
 <p>Handle duplicates, invalid values and inconsistencies</p>
-<p>Exploratory data analysis</p>
-<p>Discover patterns, distributions and relationships</p>
-<p>Business analysis / Feature engineering</p>
-<p>Calculate KPIs or prepare model inputs</p>
-<p>Dashboard / Machine learning / AI</p>
-<p>Present insights, predictions and recommendations</p>
-<p>Business decisions</p>
-<p>Take informed actions</p>
+<figure class="fig"><ol class="flow"><li><strong>Exploratory data analysis</strong><br>Discover patterns, distributions and relationships</li><li><strong>Business analysis / Feature engineering</strong><br>Calculate KPIs or prepare model inputs</li><li><strong>Dashboard / Machine learning / AI</strong><br>Present insights, predictions and recommendations</li><li><strong>Business decisions</strong><br>Take informed actions</li></ol></figure>
 <p>In practice, EDA and data cleaning are iterative. Discovering an unexpected pattern may require returning to the cleaning stage.</p>
 <h2 id="s38-3"><span class="sec-num">38.3</span> Data cleaning vs EDA vs feature engineering</h2>
 <div class="tbl"><table><thead><tr><th>Process</th><th>Purpose</th><th>Example</th></tr></thead><tbody><tr><td>Data profiling</td><td>Understand dataset characteristics</td><td>Identify missing columns</td></tr><tr><td>Data cleaning</td><td>Correct data-quality problems</td><td>Remove verified duplicate transactions</td></tr><tr><td>EDA</td><td>Discover patterns and relationships</td><td>Investigate declining regional revenue</td></tr><tr><td>Feature engineering</td><td>Create useful variables</td><td>Calculate customer purchase frequency</td></tr><tr><td>Statistical analysis</td><td>Evaluate hypotheses and uncertainty</td><td>Test whether conversion rates differ</td></tr><tr><td>Machine learning</td><td>Learn predictive patterns</td><td>Predict customer churn</td></tr><tr><td>Business Intelligence</td><td>Present actionable information</td><td>Build a management dashboard</td></tr></tbody></table></div>
 <div class="ch-part" id="c38-pb"><span class="ch-part-label">Part B</span> Understanding Your Dataset</div>
 <h2 id="s38-4"><span class="sec-num">38.4</span> Types of variables</h2>
 <p>Before analyzing data, understand the types of variables available.</p>
-<p>Data variables</p>
-<p>Numerical</p>
-<p>Quantitative measurements</p>
-<p>Discrete</p>
-<p>Order count, number of employees, token count</p>
-<p>Continuous</p>
-<p>Temperature, latency, weight, duration</p>
-<p>Categorical</p>
-<p>Groups or classifications</p>
-<p>Nominal</p>
-<p>Region, court name, department</p>
-<p>Ordinal</p>
-<p>Low, medium, high risk</p>
+<div class="tbl plain"><table><thead><tr><th>Variable type</th><th>Sub-type</th><th>Meaning / examples</th></tr></thead><tbody><tr><td>Numerical</td><td>—</td><td>Quantitative measurements</td></tr><tr><td>Numerical</td><td>Discrete</td><td>Order count, number of employees, token count</td></tr><tr><td>Numerical</td><td>Continuous</td><td>Temperature, latency, weight, duration</td></tr><tr><td>Categorical</td><td>—</td><td>Groups or classifications</td></tr><tr><td>Categorical</td><td>Nominal</td><td>Region, court name, department</td></tr><tr><td>Categorical</td><td>Ordinal</td><td>Low, medium, high risk</td></tr></tbody></table></div>
 <p>Other important variable types include dates, timestamps, identifiers, free-form text and Boolean values.</p>
 <p>A customer ID may contain numbers, but calculating its average would have no meaningful business interpretation.</p>
 <h2 id="s38-5"><span class="sec-num">38.5</span> Create a sample business dataset</h2>
@@ -172,12 +153,7 @@ plt.show()</code></pre>
 <div class="tbl"><table><thead><tr><th>Histogram</th><th>Bar chart</th></tr></thead><tbody><tr><td>Numerical intervals</td><td>Discrete categories</td></tr><tr><td>Bars generally touch</td><td>Bars generally separated</td></tr><tr><td>Shows distribution</td><td>Shows category comparison</td></tr><tr><td>Example: Salary distribution</td><td>Example: Revenue by region</td></tr></tbody></table></div>
 <h2 id="s38-16"><span class="sec-num">38.16</span> Normal distribution and skewness</h2>
 <p>Skewness measures distribution asymmetry.</p>
-<p>Negative skew — left-skewed</p>
-<p>Long tail toward smaller values</p>
-<p>Symmetric distribution</p>
-<p>Balanced tails around the center</p>
-<p>Positive skew — right-skewed</p>
-<p>Long tail toward larger values</p>
+<div class="tbl plain"><table><thead><tr><th>Shape</th><th>Description</th></tr></thead><tbody><tr><td>Negative skew — left-skewed</td><td>Long tail toward smaller values</td></tr><tr><td>Symmetric distribution</td><td>Balanced tails around the center</td></tr><tr><td>Positive skew — right-skewed</td><td>Long tail toward larger values</td></tr></tbody></table></div>
 <div class="tbl"><table><thead><tr><th>Distribution</th><th>Typical example</th></tr></thead><tbody><tr><td>Positive skew</td><td>Salaries, house prices, API latency</td></tr><tr><td>Negative skew</td><td>Scores on a very easy examination</td></tr><tr><td>Approximately symmetric</td><td>Some physical measurements</td></tr></tbody></table></div>
 <p>Calculate skewness:</p>
 <pre class="code" data-lang="python"><code>df["revenue"].skew()</code></pre>
