@@ -243,7 +243,7 @@ def convert(n,src):
         if m:
             flush(); t=strip(s); zone=False
             mm=re.match(r'(\d+)\.(\d+)\s+(.*)',t)
-            sm=re.match(r'Scenario (\d+):\s*(.*)',t)
+            sm=re.match(r'(?:Scenario|Question) (\d+):\s*(.*)',t)
             if mm:
                 qa_mode=None if qa_mode in('rev','prio') else qa_mode
                 out.append('<h2 id="s%s-%s"><span class="sec-num">%s.%s</span> %s</h2>'%(mm.group(1),mm.group(2),mm.group(1),mm.group(2),inline(mm.group(3))))
@@ -254,8 +254,8 @@ def convert(n,src):
                 j=i+1; buf=[]
                 while j<N and not re.match(r'^#{1,2}\s',lines[j]): buf.append(lines[j]); j+=1
                 paras=[p.strip() for p in '\n'.join(buf).split('\n\n') if p.strip()]
-                paras=[re.sub(r'^\*\*Suggested answer:\*\*\s*','',p) for p in paras]
-                paras=[p for p in paras if p and p!='**Suggested answer:**']
+                paras=[re.sub(r'^\*\*(?:Suggested answer|Answer):\*\*\s*','',p) for p in paras]
+                paras=[p for p in paras if p and p not in ('**Suggested answer:**','**Answer:**')]
                 out.append('<details class="qa" id="q%d-s%d" data-level="Scenario-based"><summary><span class="q-num">S%d</span><span class="q-text">%s</span></summary><div class="ans">%s</div></details>'%(n,k,k,inline(title),''.join('<p>'+inline(p.replace('\n',' '))+'</p>' for p in paras)))
                 i=j; continue
             else:

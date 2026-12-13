@@ -348,35 +348,7 @@
      "n": 48,
      "title": "End-to-end automated MIS systems",
      "priority": "Very High",
-     "planned": [
-      "Business problem statement",
-      "Complete system design",
-      "Data connectors",
-      "ETL pipeline",
-      "Data quality engine",
-      "Database architecture",
-      "Semantic layer",
-      "KPI engine",
-      "Interactive dashboards",
-      "Conversational BI",
-      "Text-to-SQL",
-      "AI agents",
-      "Agent memory",
-      "Predictive analytics",
-      "Anomaly detection",
-      "Decision support",
-      "Report generation",
-      "Workflow automation",
-      "Human approvals",
-      "Security",
-      "Optimization",
-      "Evaluation",
-      "Deployment",
-      "Observability",
-      "Portfolio presentation",
-      "System design questions",
-      "Final revision"
-     ]
+     "lede": "The complete AI Business Analyst platform: architecture, ETL, semantic layer, agents, forecasting, workflows, reporting, security, deployment, evaluation and interview strategy."
     }
    ]
   }
