@@ -242,30 +242,13 @@
      "n": 37,
      "title": "KPIs and business performance metrics",
      "priority": "Very High",
-     "planned": [
-      "Revenue metrics",
-      "Profitability",
-      "Financial metrics",
-      "SaaS metrics",
-      "Customer metrics",
-      "Sales metrics",
-      "Marketing metrics",
-      "HR metrics",
-      "Operations metrics",
-      "Customer support",
-      "Inventory metrics",
-      "AI metrics",
-      "Business comparisons",
-      "Financial variance",
-      "Automation metrics",
-      "KPI engineering",
-      "Practical project"
-     ]
+     "lede": "KPIs and metrics across finance, SaaS, sales, marketing, HR, operations, support, inventory and AI, plus a Python and SQL KPI engine."
     },
     {
      "n": 38,
      "title": "Exploratory data analysis (EDA)",
-     "priority": "High"
+     "priority": "High",
+     "lede": "Exploratory data analysis: profiling, descriptive statistics, distributions, outliers, correlation, missing data, time series and AI-assisted EDA."
     },
     {
      "n": 39,

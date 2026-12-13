@@ -1,5 +1,6 @@
 import re,sys,ast,html,json,os
 FLOWS=os.environ.get('FLOWS')=='1'
+NOZONE=os.environ.get('NOZONE')=='1'
 LEGACY=os.environ.get('LEGACY')=='1'  # chapters 32-43: keep original flow/stat behaviour, apply only the code-glue repair
 ROOT='d:/Projects/AI Engineer Prep Guide/'
 WIDGET=re.compile(r'simulator|calculator|explorer|analyzer|selector|demonstration|estimator|executive|dashboard',re.I)
@@ -313,7 +314,7 @@ def convert(n,src):
         if not s or s=='---':
             flush(); i+=1; continue
         if re.match(r'^\[image\]|^(SciPy|plotly\.com|Streamlit Docs|Matplotlib|seaborn|PostgreSQL|MDN|TanStack|Plotly Dash)[^.]{0,60}$',s): i+=1; continue
-        if zone and len(s)<70 and not s.endswith('.'):
+        if zone and not NOZONE and len(s)<70 and not s.endswith('.'):
             i+=1; continue
         if re.match(r'^This may or may not',s): i+=1; continue
         para.append(s); i+=1

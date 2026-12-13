@@ -1,6 +1,6 @@
 import json,re,os,glob
 R='d:/Projects/AI Engineer Prep Guide/'
-chs=[44,45,46,47,48]
+chs=[37,38,44,45,46,47,48]
 meta={}
 def footer(n):
     t=open(R+'sources/section-%02d.md'%n,encoding='utf-8').read()
@@ -22,7 +22,9 @@ for n in chs:
     json.dump([],open(R+'content/technologies/ch%02d.json'%n,'w',encoding='utf-8'))
     meta[n]=footer(n)
 b=json.load(open(R+'content/book.json',encoding='utf-8'))
-led={48:'The complete AI Business Analyst platform: architecture, ETL, semantic layer, agents, forecasting, workflows, reporting, security, deployment, evaluation and interview strategy.',
+led={37:'KPIs and metrics across finance, SaaS, sales, marketing, HR, operations, support, inventory and AI, plus a Python and SQL KPI engine.',
+38:'Exploratory data analysis: profiling, descriptive statistics, distributions, outliers, correlation, missing data, time series and AI-assisted EDA.',
+48:'The complete AI Business Analyst platform: architecture, ETL, semantic layer, agents, forecasting, workflows, reporting, security, deployment, evaluation and interview strategy.',
 47:'Time series, stationarity, baselines, exponential smoothing, ARIMA/SARIMA, Prophet, ML and deep forecasting, leakage, backtesting, intervals, anomaly detection and drift.',
 44:'Automated reporting pipelines, Excel with XlsxWriter, PDFs with ReportLab and WeasyPrint, Jinja2 templates, scheduling, email, S3 storage, versioning, validation and ROI.',
 46:'Automated insights, variance and contribution analysis, drivers, root cause, cohorts, scenarios, recommendations, human-in-the-loop and insight evaluation.',
@@ -30,6 +32,6 @@ led={48:'The complete AI Business Analyst platform: architecture, ETL, semantic 
 byn={c['n']:c for p in b['parts'] for c in p['chapters']}
 for n in chs:
     c=byn[n]; c.pop('planned',None); c['lede']=led[n]
-    if n+1 in byn and meta[n]: byn[n+1]['planned']=meta[n]
+    if n+1 in byn and meta[n] and not glob.glob(R+'content/chapters/ch%02d-*.html'%(n+1)): byn[n+1]['planned']=meta[n]
 json.dump(b,open(R+'content/book.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 print({n:len(v) for n,v in meta.items()})
