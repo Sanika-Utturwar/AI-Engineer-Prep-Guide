@@ -149,6 +149,10 @@ fill('GLOSSARY', json(glossary));
 fill('TECH', json(technologies));
 fill('JS', read(P('app', 'app.js')));
 fs.writeFileSync(OUT, html);
+// GitHub Pages serves docs/index.html
+fs.mkdirSync(P('docs'), { recursive: true });
+fs.writeFileSync(P('docs', 'index.html'), html);
+fs.writeFileSync(P('docs', '.nojekyll'), '');
 
 // ---------- report ----------
 const written = allChapters.filter((c) => c.available).map((c) => c.n);

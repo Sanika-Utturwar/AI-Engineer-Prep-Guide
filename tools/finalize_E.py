@@ -1,6 +1,6 @@
 import json,re,os,glob
 R='d:/Projects/AI Engineer Prep Guide/'
-chs=[44,45,46]
+chs=[44,45,46,47]
 meta={}
 def footer(n):
     t=open(R+'sources/section-%02d.md'%n,encoding='utf-8').read()
@@ -22,7 +22,8 @@ for n in chs:
     json.dump([],open(R+'content/technologies/ch%02d.json'%n,'w',encoding='utf-8'))
     meta[n]=footer(n)
 b=json.load(open(R+'content/book.json',encoding='utf-8'))
-led={44:'Automated reporting pipelines, Excel with XlsxWriter, PDFs with ReportLab and WeasyPrint, Jinja2 templates, scheduling, email, S3 storage, versioning, validation and ROI.',
+led={47:'Time series, stationarity, baselines, exponential smoothing, ARIMA/SARIMA, Prophet, ML and deep forecasting, leakage, backtesting, intervals, anomaly detection and drift.',
+44:'Automated reporting pipelines, Excel with XlsxWriter, PDFs with ReportLab and WeasyPrint, Jinja2 templates, scheduling, email, S3 storage, versioning, validation and ROI.',
 46:'Automated insights, variance and contribution analysis, drivers, root cause, cohorts, scenarios, recommendations, human-in-the-loop and insight evaluation.',
 45:'Text-to-SQL, schema linking and schema RAG, semantic layers, SQL security, structured metric compilers, agentic SQL, conversational memory and evaluation.'}
 byn={c['n']:c for p in b['parts'] for c in p['chapters']}
